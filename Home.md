@@ -39,9 +39,11 @@ export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
 `cd rpl-superbuild`<br>
 `./scripts/basic_setup.sh`
 
-3. Add those, after adding your ROS version (kinetic,melodic) and the exact path to the robotology-setup.bash, into your **.bashrc** file (thus updating your ENV variables) and restart the terminal (or `source ~/.bashrc`):
-`. /opt/ros/ROS_VERSION/setup.bash`<br>
-`. /PATH/TO/robotology-setup.bash`
+3. Add those, after adding your ROS version (kinetic,melodic) and the exact path to the robotology-setup.bash, into your **.bashrc** file (thus updating your ENV variables) and restart the terminal (or `source ~/.bashrc`):<br>
+```bash
+. /opt/ros/ROS_VERSION/setup.bash
+. /PATH/TO/robotology-setup.bash
+```
 
 4. Build the superbuild:
 `mkdir -p build`<br>
