@@ -42,5 +42,17 @@
 
 5. Press 'c' (cmake configuration), put ON the projects that you would like to build, press 'c', 'c', 'g'
 
-# Building Superbuild and Projects
-1. 
+## Building Superbuild and Projects
+1. Build the whole superbuild and install it if needed:<br>
+`cd $ROBOTOLOGY_ROOT`<br>
+`cd build`<br>
+`make`<br>
+`make install`
+
+2. Build a sub-project in the superbuild and install it if needed:<br>
+`cd $ROBOTOLOGY_ROOT`<br>
+`cd build`<br>
+`make SUB_PROJECT_NAME`<br>
+`cd $ROBOTOLOGY_ROOT/build/modules/module_a`<br>
+`make install`
+
