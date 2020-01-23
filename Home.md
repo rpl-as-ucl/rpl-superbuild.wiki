@@ -56,3 +56,24 @@
 `cd $ROBOTOLOGY_ROOT/build/modules/module_a`<br>
 `make install`
 
+## Create New Project
+When a new project is created:
+1. A [new REPO](https://github.com/new) needs to be created, let's call it project_new.
+
+2. Create a new file inside (use examples already there): rpl-superbuild/cmake folder named Buildproject_new.cmake
+
+3. Modify the project CMakeLists.txt file in the superbuild projects folder by adding the line:<br>
+```bash
+# Compile project_x
+find_or_build_package_with_tag(project_X OFF)
+```
+
+4. Add the required hashtag for dependency or modules in the cmake/ProjectsTags.cmake file for the build.
+
+5. Commit the changes:
+```bash
+git add cmake/Buildproject_new.cmake
+git add projects/project_new_PROJECT_NAME/CMakeLists.txt
+git commit -m "Added project_new to the project_new_PROJECT_NAME"
+git push origin master
+```
