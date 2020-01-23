@@ -24,3 +24,23 @@
 5. Add the extracted ssh-rsa key into your host ssh keys, e.g. for github in github-keys (https://github.com/settings/keys).
 
 ## RPL Superbuild Download
+1. Clone RPL superbuild<br>
+`git clone git@github.com:rpl-as-ucl/rpl-superbuild.git`
+
+2. Install the basic dependencies
+`cd rpl-superbuild`<br>
+`./scripts/basic_setup.sh`
+
+3. Add those, after adding your ROS version (kinetic,melodic) and the exact path to the robotology-setup.bash, into your **.bashrc** file (thus updating your ENV variables) and restart the terminal (or `source ~/.bashrc`):
+`. /opt/ros/ROS_VERSION/setup.bash`<br>
+`. /PATH/TO/robotology-setup.bash`
+
+4. Build the superbuild:
+`mkdir -p build`<br>
+`cd build`<br>
+`ccmake ..`
+
+5. Press 'c' (cmake configuration), put ON the projects that you would like to build, press 'c', 'c', 'g'
+
+# Building Superbuild and Projects
+1. 
