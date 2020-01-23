@@ -23,6 +23,14 @@
 
 5. Add the extracted ssh-rsa key into your host ssh keys, e.g. for github in github-keys (https://github.com/settings/keys).
 
+6. Add the following to your ~/.baschrc:
+```bash
+parse_git_branch() {
+     git branch 2> /dev/null | sed -e '/^[^*]/d' -e 's/* \(.*\)/ (\1)/'
+}
+export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
+```
+
 ## RPL Superbuild Download
 1. Clone RPL superbuild<br>
 `git clone git@github.com:rpl-as-ucl/rpl-superbuild.git`
