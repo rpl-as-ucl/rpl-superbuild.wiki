@@ -25,7 +25,7 @@ ssh-keygen -t rsa -C "dimitrios.kanoulas@example.com
 
 4. Add RSA identity to the authentication agent:
 ```bash
-ssh-add`<br>
+ssh-add
 cat ~/.ssh/id_rsa.pub
 ```
 
@@ -49,7 +49,7 @@ git clone git@github.com:rpl-as-ucl/rpl-superbuild.git
 ```bash
 cd rpl-superbuild
 ./scripts/basic_setup.sh
-```bash
+```
 
 3. Add those, after adding your ROS version (kinetic,melodic) and the exact path to the robotology-setup.bash, into your **.bashrc** file (thus updating your ENV variables) and restart the terminal (or `source ~/.bashrc`):
 ```bash
