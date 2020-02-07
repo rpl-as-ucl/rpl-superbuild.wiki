@@ -104,3 +104,15 @@ git add projects/project_new_PROJECT_NAME/CMakeLists.txt
 git commit -m "Added project_new to the project_new_PROJECT_NAME"
 git push origin master
 ```
+# Key update (sudo apt-get update)
+If you get any:
+```bash
+W: GPG error: http://packages.ros.org/ros/ubuntu xenial InRelease: The following signatures couldn't be verified because the public key is not available: NO_PUBKEY F42ED6FBAB17C654
+W: The repository 'http://packages.ros.org/ros/ubuntu xenial InRelease' is not signed.
+N: Data from such a repository can't be authenticated and is therefore potentially dangerous to use.
+N: See apt-secure(8) manpage for repository creation and user configuration details.
+```
+then
+```bash
+sudo -E apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key F42ED6FBAB17C654
+```
