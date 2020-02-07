@@ -116,3 +116,7 @@ then
 ```bash
 sudo -E apt-key adv --keyserver 'hkp://keyserver.ubuntu.com:80' --recv-key F42ED6FBAB17C654
 ```
+
+# Install NVIDIA drivers on Ubuntu 16.04LTS
+1. Open the Software Updater and enable Canonical Partners and Canonical Partners (Source Code)
+2. In the Software Updater, go to Additional Driver and select the 384.130 driver
